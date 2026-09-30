@@ -16,7 +16,7 @@
   "skills": [
     {
       "category": "Backend",
-      "items": ["Laravel", "Express.js", "REST APIs", "API Architecture"]
+      "items": ["Laravel", "Express.js", "FastAPI", "REST APIs", "API Architecture"]
     },
     {
       "category": "Frontend",
@@ -91,6 +91,13 @@
       "tech": ["React", "Express.js", "MongoDB"],
       "description": "I am part of the team and built API for an online platform that manages students financial accounts confirmations and elections for Institutions of Higher Learning.",
       "url": "https://litsamaiso.vercel.app/",
+      "image": null
+    },
+    {
+      "title": "Tsebo",
+      "tech": ["React", "FastAPI", "MongoDB"],
+      "description": "I built Tsebo on my own: a point-of-sale app for small shops in Lesotho that combines a till with barcode scanning, stock tracking and a credit book, with reports in plain English or Sesotho.",
+      "url": "https://tsebo-prod.vercel.app/",
       "image": null
     }
   ],

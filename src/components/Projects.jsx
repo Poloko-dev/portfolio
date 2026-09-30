@@ -29,14 +29,16 @@ export default function Projects() {
               ))}
             </div>
             <p>{project.description}</p>
-            <a
-              href={project.url}
-              className="project-link"
-              target="_blank"
-              rel="noopener noreferrer"
-            >
-              View project
-            </a>
+            {project.url && (
+              <a
+                href={project.url}
+                className="project-link"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                View project
+              </a>
+            )}
           </div>
         ))}
       </div>
