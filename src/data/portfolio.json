@@ -40,7 +40,7 @@
     },
     {
       "category": "Tools",
-      "items": ["Git", "Docker", "Linux", "CI/CD", "Cloudflare", "Caddy", "Oracle Cloud VPS", "Postman", "Slack", "Linear", "ClickUp"]
+      "items": ["Git", "Docker", "Linux", "Cloudflare", "Caddy", "VPS", "Postman", "Slack", "Linear", "ClickUp"]
     }
   ],
   "experience": [
