@@ -40,7 +40,7 @@
     },
     {
       "category": "Tools",
-      "items": ["Git", "Docker", "Linux", "CI/CD", "Postman", "Slack", "Linear", "ClickUp"]
+      "items": ["Git", "Docker", "Linux", "CI/CD", "Cloudflare", "Caddy", "Oracle Cloud VPS", "Postman", "Slack", "Linear", "ClickUp"]
     }
   ],
   "experience": [
@@ -53,6 +53,28 @@
         "Technical Lead for the development of industry grade SaMMy social media and mention management platform",
         "Conducted in-person meetings with the clients to gather requirements and provide technical solutions.",
         "Main DevOps engineer for SaMMy, responsible for CI/CD pipelines, containerization, and deployment strategies."
+      ]
+    },
+    {
+      "role": "CTO / Co-Founder",
+      "company": "Litsamaiso",
+      "location": "Maseru, Lesotho",
+      "period": "Present",
+      "highlights": [
+        "Own infrastructure, system architecture, tech stack and technical vision for the platform.",
+        "Built the API for an online platform that manages student financial account confirmations and elections for institutions of higher learning.",
+        "Provide customer support to client institutions."
+      ]
+    },
+    {
+      "role": "CEO / Co-Founder",
+      "company": "Tsebo",
+      "location": "Maseru, Lesotho",
+      "period": "Present",
+      "highlights": [
+        "Co-founded Tsebo with Rethabile Lebelo, a till, stock book and online marketplace for small businesses in Lesotho.",
+        "Responsible for system architecture, product vision and DevOps.",
+        "Fully deployed the project and configured everything from scratch: Oracle Cloud VPS, Cloudflare and Caddy."
       ]
     },
     {
@@ -82,21 +104,21 @@
     {
       "title": "SaMMy Social Media Management and Mentions Platform",
       "tech": ["React", "Express.js", "MongoDB"],
-      "description": "I am a Tech Lead and part of the team developing SaMMy, a social media management and mentions platform.",
+      "description": "I am Tech Lead and Co-founder of SaMMy, a social media management and mentions platform.",
       "url": "https://sammycentral.com/",
       "image": null
     },
     {
       "title": "Litsamaiso",
       "tech": ["React", "Express.js", "MongoDB"],
-      "description": "I am part of the team and built API for an online platform that manages students financial accounts confirmations and elections for Institutions of Higher Learning.",
+      "description": "I am a CTO and Co-founder of Litsamaiso, an online platform for student financial account confirmations and elections at institutions of higher learning.",
       "url": "https://litsamaiso.vercel.app/",
       "image": null
     },
     {
       "title": "Tsebo",
       "tech": ["React", "FastAPI", "MongoDB"],
-      "description": "I built Tsebo on my own: a point-of-sale app for small shops in Lesotho that combines a till with barcode scanning, stock tracking and a credit book, with reports in plain English or Sesotho.",
+      "description": "I am a CEO and Co-founder of Tsebo, a till, stock book and online marketplace in one for small businesses in Lesotho.",
       "url": "https://tsebo-prod.vercel.app/",
       "image": null
     }
